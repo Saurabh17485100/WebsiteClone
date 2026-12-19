@@ -3,7 +3,8 @@
     font-family: Arial;
     border: border-box;
 }
-body{
+
+body {
     overflow-x: hidden;
 }
 
@@ -71,7 +72,7 @@ body{
     display: flex;
     height: 40px;
     width: 500px;
-    justify-content: space-evenly:
+    justify-content: space-evenly;
 }
 
 .icon {
@@ -176,14 +177,14 @@ body{
 
 /* main contect */
 
-.content{
+.content {
     display: flex;
     flex-direction: column;
 }
 
 
 .mainbox {
-    
+
     display: flex;
 
 }
@@ -192,26 +193,27 @@ body{
 
 
 .content2 {
-    
-    width:50%;
-    
-    
+
+    width: 50%;
+
+
 
 }
-.content2 img{
+
+.content2 img {
     object-fit: contain;
     height: 306px;
 }
 
 .content3 {
-   
-    width: 50%;
-} 
 
-.content3 img{
+    width: 50%;
+}
+
+.content3 img {
     object-fit: contain;
-        height: 306px;
-    
+    height: 306px;
+
 }
 
 
@@ -269,7 +271,7 @@ body{
 
 }
 
-.foot a{
+.foot a {
     text-decoration: none;
     color: white;
 }
