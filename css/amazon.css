@@ -1,0 +1,341 @@
+* {
+    margin: 0px;
+    font-family: Arial;
+    border: border-box;
+}
+body{
+    overflow-x: hidden;
+}
+
+/* main div */
+.maincontainer {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.border {
+    border: 2px solid transparent;
+}
+
+.border:hover {
+    border: 2px solid white;
+}
+
+/* Amazon logo */
+
+.navlogo {
+    height: 50px;
+    width: 140px;
+    margin-top: 10px;
+
+}
+
+.logo {
+    background-image: url(Amazon-Logo-PNG.png);
+    background-size: cover;
+    display: flex;
+    height: 50px;
+    width: 100%;
+
+}
+
+
+/* address */
+.add {
+    height: 50px;
+    width: 140px;
+    margin-left: 15px;
+    align-items: center;
+    margin-top: 10px;
+
+}
+
+.locate1 {
+    display: flex;
+
+
+}
+
+.marg {
+    margin-left: 18px;
+}
+
+
+
+.ddddd {
+    display: flex;
+    height: 40px;
+    width: 500px;
+    justify-content: space-evenly:
+}
+
+.icon {
+    height: 40px;
+    width: 45px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    background-color: rgba(215, 232, 67, 0.934);
+    color: #0f1111;
+
+}
+
+.navall {
+    height: 40px;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+
+
+
+}
+
+.india {
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+
+}
+
+
+.english {
+    display: flex;
+
+}
+
+.hhtt {
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 1rem;
+}
+
+
+.got {
+    justify-self: center;
+    align-items: center;
+}
+
+.kut {
+    font-size: 13px;
+    font-family: Calibri;
+}
+
+.luck {
+    font-weight: 700;
+}
+
+.bag {
+    background-color: transparent;
+    color: white;
+    border: none;
+    font-weight: 700;
+
+}
+
+
+
+
+
+.maincontainer2 {
+    height: 40px;
+    background-color: #263232f1;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.panel p {
+    display: inline;
+    width: 600px;
+    margin-left: 15px;
+
+}
+
+.panel {
+    width: 70%;
+}
+
+.bold {
+    font-weight: 700;
+
+}
+
+
+
+
+/* main contect */
+
+.content{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.mainbox {
+    
+    display: flex;
+
+}
+
+
+
+
+.content2 {
+    
+    width:50%;
+    
+    
+
+}
+.content2 img{
+    object-fit: contain;
+    height: 306px;
+}
+
+.content3 {
+   
+    width: 50%;
+} 
+
+.content3 img{
+    object-fit: contain;
+        height: 306px;
+    
+}
+
+
+
+
+.mainbox1 {
+
+    display: flex;
+
+}
+
+
+
+
+.content11 {
+
+    width: 50%;
+
+
+
+}
+
+.content11 img {
+    object-fit: contain;
+    height: 306px;
+}
+
+.content22 {
+
+    width: 50%;
+}
+
+.content22 img {
+    object-fit: contain;
+    height: 306px;
+
+}
+
+
+
+
+
+
+
+
+.foot {
+    display: flex;
+    height: 50px;
+    background-color: #033351e5;
+    font-weight: 700;
+    justify-content: center;
+    color: white;
+    align-items: center;
+
+
+}
+
+.foot a{
+    text-decoration: none;
+    color: white;
+}
+
+.mainfoot {
+    display: flex;
+    height: 200px;
+    background-color: #222f3d;
+    color: white;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top: 15px;
+}
+
+
+ul a {
+    display: block;
+    color: white;
+    font-size: .8rem;
+    margin-top: 10px;
+    text-decoration: none;
+
+}
+
+
+.lastfoot {
+    background-color: #222f3d;
+    columns: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid white;
+    height: 70px;
+}
+
+.hot {
+    height: 50px;
+    width: 140px;
+
+}
+
+
+.hot1 {
+    background-image: url(Amazon-Logo-PNG.png);
+    background-size: cover;
+    height: 50px;
+    width: 100%;
+    margin-top: 8px;
+
+}
+
+
+.pot {
+    height: 40px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    font-size: .8rem;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+
+}
+
+.pot3 {
+    padding: 5px;
+}

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <table>
+        <form action="">
+            <caption>Novell Services Login</caption> <br>
+
+            <tr>
+                <td><label for="name">Username:</label> </td>
+                <td><input type="text" id="name"></td>
+            </tr> <br>
+            <tr>
+                <td><label for="pass">Password:</label></td>
+                <td><input type="password" name="" id="pass"></td>
+            </tr><br>
+            <tr>
+                <td><label for="city">City of <br> Employment:</label></td>
+                <td><input type="text" name="" id="city"></td>
+            </tr> <br>
+            <tr>
+                <td><label for="">Web Server:</label></td>
+                <td><select name="" id="">
+                        <option disabled selected>-Choose a server-</option>
+                    </select></td>
+            </tr> <br>
+
+            <tr>
+                <td><label for="op">Please specify <br> your role:</label></td>
+
+                <td>
+                    <input type="radio" name="op" id="op"> <label for="op">Admin</label> <br>
+
+                    <input type="radio" name="op" id="opp"><label for="opp">Engineer</label> <br>
+
+
+                    <input type="radio" name="op" id="op"><label for="oppp">Manager</label> <br>
+
+
+                    <input type="radio" name="op" id="opppp"><label for="opppp">Guest</label> <br>
+                </td><br><br>
+
+            </tr> <br><br><br><br>
+
+            <tr>
+                <td>Single Sign-on <br> to the following:</td>
+                <td> <input type="checkbox" id="mail"><label for="mail">mail</label><br>
+                    <input type="checkbox" id="pay"><label for="pay">payroll</label><br>
+                    <input type="checkbox" id="mail"><label for="mail">Self-Service</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td><input type="submit" value="Login"></td>
+                <td><input type="reset" value="Reset"></td>
+            </tr>
+
+
+
+
+        </form>
+
+    </table>
+
+    <br><br><br><br>
+    <hr>
+
+    <form action="">
+        <h2>Feedback Form</h2>
+
+
+        <label for="name">Full Name:</label> <br>
+        <input type="text" placeholder="Enter your name" name="" id="name" required> <br><br>
+
+        <label for="email">Email:</label>
+        <br>
+        <input type="text" placeholder="example@email.com" name="" id="email" required><br><br>
+
+        <label for="pass">Password:</label><br>
+        <input type="text" placeholder="Enter password" name="" id="pass" required><br><br>
+
+        <label for="rate">Rate our service(1-10):</label><br>
+        <input type="text" min="1" max="10" size="5" placeholder="5" name="" id="rate"> <br><br>
+
+        <label for="date">Date of Visit:</label><br>
+        <input type="date" id="date"> <br><br>
+
+        <h3>How did you hear about us?</h3>
+        <input type="radio" name="lab" id="us"><label for="us">Friend</label> <br>
+        <input type="radio" name="lab" id="usa"><label for="usa">Intemet</label> <br>
+        <input type="radio" name="lab" id="usb"><label for="usb">Advertisements</label> <br>
+
+
+        <h3> What did you like about our service? (Select all the apply)</h3>
+        <input type="checkbox" id="check"><label for="check">Quality</label> <br>
+        <input type="checkbox" id="check"><label for="check">Speed</label> <br>
+        <input type="checkbox" id="check"><label for="check">Customer Support</label> <br> <br>
+
+        <label for="text">Additional Comments</label> <br>
+        <textarea name="" rows="4" cols="70" id="text" placeholder="Write your feedback hear...."></textarea> <br><br>
+
+
+        <input type="submit" value="Submit Feedback">
+
+    </form>
+
+    <hr>
+    <br>
+    <br>
+
+
+    <table>
+        <form action="">
+            <h2>Student Registration Form</h2>
+            <tr>
+                <td>
+                    <label for="name">FIRST NAME</label>
+                </td>
+                <td>
+                    <input type="text" name="" placeholder="abcdef" id="name"> (max30 characters a-a and A-Z)
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="name">LAST NAME</label>
+                </td>
+                <td>
+                    <input type="text" name="" placeholder="abcdef" id="last"> (max30 characters a-a and A-Z)
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="date">DATE OF BIRTH </label></td>
+                <td><input type="" name="" id="date"></td>
+            </tr>
+
+            <tr>
+                <td><label for="eamil">Email ID </label></td>
+                <td><input type="email" placeholder="abc@gmail.com" name="" id="email"></td>
+            </tr>
+
+            <tr>
+                <td><label for="NUMBER">MOBILE NUMBER </label></td>
+                <td><input type="tel" min="1" max="10" id="NUMBER">(10 digit number)</td>
+            </tr>
+
+            <tr>
+                <td><label>GENDER</label></td>
+                <td><input type="radio" name="gender" id="MALE"> <label for="MALE">Male</label>
+                    <input type="radio" name="gender" id="FeMale"> <label for="Female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="">ADDRESS</label>
+                </td>
+                <td>
+                    <textarea name="" id=""></textarea>
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="city">CITY</label>
+                </td>
+                <td>
+                    <input type="text" name="" id="city">(max30 character a-z and A-Z)
+
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="pin">PIN CODE</label>
+                </td>
+                <td>
+                    <input type="text" name="" id="pin">(6 digit number)
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="">STATE</label>
+                </td>
+                <td>
+                    <input type="text" placeholder="enter state" name="" id="">(max30 character a-z and A-Z)
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="">COUNTRY</label>
+                </td>
+                <td>
+                    <input type="text" name="" id="">
+
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <label for="">HOBBIES</label>
+                </td>
+                <td>
+                    <input type="checkbox" name="" id=""> <label for="">Drawing</label>
+                    <input type="checkbox" name="" id=""> <label for="">Drawing</label>
+                    <input type="checkbox" name="" id=""> <label for="">Drawing</label><br>
+                    <input type="checkbox" name="" id=""> <label for="">Other</label>
+                    <input type="text" name="" id="">
+
+                </td>
+            </tr>
+            <tr>
+                <td>QUALIFICATION</td>
+                <td>
+                    <table border="1">
+                        <tr>
+                            <th>SLNO.</th>
+                            <th>Examination</th>
+                            <th>Board</th>
+                            <th>percentage</th>
+                            <th>Year of Passing</th>
+                        </tr>
+                        <tr>
+                            <td>1</td>
+                            <td>class X </td>
+                            <td>Uttar Pradesh</td>
+                            <td>85</td>
+                            <td>2020</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>class XII</td>
+                            <td>Uttar Pradesh</td>
+                            <td>75</td>
+                            <td>2022</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Garduation</td>
+                            <td>AKTU</td>
+                            <td>83</td>
+                            <td>2026</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Master</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                    </table> (10 char max) &nbsp;&nbsp; (upto 2 decimal)
+                </td>
+            </tr>
+
+            <tr>
+                <td>COURSES APPLIED FOR</td>
+                <td>
+                    <input type="radio" name="course" id="bca"><label for="bca">BCA</label>
+                    <input type="radio" name="course" id="bco"><label for="bco">B.Com</label>
+                    <input type="radio" name="course" id="bs"><label for="bs">B.sc</label>
+                    <input type="radio" name="course" id="ba"><label for="ba">B.A</label>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="submit" value="Submit">
+                    <input type="submit" value="Submit">
+                </td>
+            </tr>
+
+
+
+
+        </form>
+
+    </table>
+
+
+
+</body>
+
+</html>

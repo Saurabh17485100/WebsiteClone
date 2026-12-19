@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    overflow-x: hidden;
+
+}
+
+header {
+    margin-top: 20px;
+}
+
+
+.navlogo {
+    width: 90%;
+    height: 85px;
+    display: flex;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    text-wrap-mode: nowrap;
+
+
+}
+
+.navlogo img {
+    width: 110px;
+    height: 75px;
+
+
+}
+
+
+.navlogo1 {
+    display: flex;
+    gap: 20px;
+    color: #000000B3;
+    font-size: 17px;
+    align-items: center;
+    justify-content: space-evenly;
+    letter-spacing: 1px;
+}
+
+.star {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    letter-spacing: 1px;
+    color: #000000B3;
+}
+
+.star img {
+    width: 25px;
+    height: 25px;
+    color: white;
+}
+
+
+.navlogo1 a select {
+    font-size: 17px;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    border: none;
+    color: #000000B3;
+    letter-spacing: 1px;
+}
+
+.navlogo1 a {
+
+    font-size: 17px;
+    letter-spacing: 1px;
+    color: #000000B3;
+    text-decoration: none;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+}
+
+
+
+
+.maincontent img {
+    width: 100%;
+    height: 250px;
+    z-index: -1;
+}
+
+.later {
+
+    position: absolute;
+    top: 230px;
+    left: 15%;
+
+
+}
+
+.later h1 {
+    color: rgb(10, 40, 239);
+    font-size: 40px;
+    text-align: center;
+}
+
+.later h3 {
+    color: white;
+    font-size: 28px;
+    max-width: 90%;
+
+}
+
+
+.socialicon {
+    width: 40px;
+    height: 110px;
+    position: absolute;
+    top: 200px;
+    right: 0;
+    text-align: center;
+    background-color: #14599E;
+    overflow-y: hidden;
+}
+
+.socialicon i {
+    font-size: 18px;
+    line-height: 2rem;
+    color: white;
+    padding-top: 2px;
+
+}
+
+
+.para {
+    font-size: 17px;
+    margin: 20px 70px;
+    line-height: 2rem;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}
+
+.para h3 {
+    margin: 10px 300px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}
+
+.para h6 {
+    font-size: 16px;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}
+
+.para p {
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: 2px;
+}

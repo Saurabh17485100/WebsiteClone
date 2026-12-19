@@ -1,0 +1,181 @@
+window.chatwootSettings = {
+    useBrowserLanguage: true,
+    launcherTitle: "Chat with us",
+    darkMode: "light",
+    type: "standard",
+    bubbleStyle: "1",
+    widgetCss: ".woot--bubble-holder .woot-widget-bubble svg{width:32px;height:32px;margin:15px;}.woot-widget-bubble.woot-elements--right{right:10px;}",
+    disablePortal: "1",
+};
+(function (d, t) {
+    let loaded = false;
+    const setWidgetExpanded = function (expanded) {
+        const holder = document.querySelector(".woot-widget-holder");
+        if (!holder) return;
+
+        if (expanded) {
+            holder.classList.add("woot-widget-holder--expanded");
+            holder.style.setProperty("bottom", "20px", "important");
+            holder.style.setProperty("height", "calc(100vh - 40px)", "important");
+            holder.style.setProperty("max-height", "calc(100vh - 40px)", "important");
+            holder.style.setProperty("width", "min(960px, calc(100vw - 40px))", "important");
+            return;
+        }
+
+        holder.classList.remove("woot-widget-holder--expanded");
+        holder.style.removeProperty("bottom");
+        holder.style.removeProperty("height");
+        holder.style.removeProperty("max-height");
+        holder.style.removeProperty("width");
+    };
+
+    window.addEventListener("message", function (event) {
+        if (typeof event.data !== "string" || event.data.indexOf("chatwoot-widget:") !== 0) {
+            return;
+        }
+
+        try {
+            const message = JSON.parse(event.data.replace("chatwoot-widget:", ""));
+            if (message.event === "toggleExpandedWindow") {
+                setWidgetExpanded(!!message.expanded);
+            } else if (message.event === "closeWindow") {
+                setWidgetExpanded(false);
+            }
+        } catch (error) {
+            console.error("Error handling LiveChat window size message", error);
+        }
+    });
+
+    const runLiveChat = function (liveChatButton) {
+        var BASE_URL = "https://livechat.aoscdn.com";
+        var g = d.createElement(t), s = d.getElementsByTagName(t)[0];
+        g.src = BASE_URL + "/packs/js/sdk.js?v=20260710-window-size-2";
+        g.defer = true;
+        g.async = true;
+        s.parentNode.insertBefore(g, s);
+        g.onload = function () {
+            window.chatwootSDK.run({
+                websiteToken: 'CnddT5FhbogqJuxKi7XB7CXY',
+                baseUrl: BASE_URL
+            });
+            window.addEventListener("chatwoot:ready", function () {
+                window.$chatwoot.toggle();
+                liveChatButton.remove();
+            });
+            window.addEventListener("chatwoot:error", function (e) {
+                console.log("Error loading LiveChat SDK", e)
+            });
+        };
+        g.onerror = function (e) {
+            console.error("Error loading LiveChat SDK", e);
+        };
+    };
+    const createLiveChatButton = function () {
+        function getButton() {
+            let styleTemplate = `
+            <style>
+                .wx-widget-bubble .widget-bubble {
+                    border-radius: 100px;
+                    border-width: 0;
+                    bottom: 20px;
+                    box-shadow: 0 8px 24px rgba(0, 0, 0, .16) !important;
+                    cursor: pointer;
+                    height: 64px;
+                    padding: 0;
+                    position: fixed;
+                    user-select: none;
+                    width: 64px;
+                    z-index: 2147483000 !important;
+                    transform-origin: center;
+                    will-change: transform, opacity;
+                    transform: translateX(0) scale(1) rotate(0deg);
+                    transition: transform 300ms ease, opacity 100ms ease, visibility 0ms linear 0ms, bottom 0ms linear 0ms;
+                }
+                .wx-widget-bubble .widget-bubble.elements--right {
+                    right: 10px;
+                }
+                .wx-widget-bubble .widget-bubble:hover {
+                    box-shadow: 0 8px 32px rgba(0, 0, 0, .4) !important;
+                }
+                .wx-widget-bubble .widget-bubble svg {
+                    height: 32px;
+                    margin: 15px;
+                    width: 32px;
+                }
+            </style>
+            `;
+            document.head.insertAdjacentHTML("beforeend", styleTemplate);
+
+            let htmlTemplate = `
+            <div class="wx-widget-bubble">
+                <button class="widget-bubble elements--right widget-init-btn" title="LightPDF Support" style="background: #009CE0;">
+                    <svg class="widget-bubble-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12.63,26.46H8.83a6.61,6.61,0,0,1-6.65-6.07,89.05,89.05,0,0,1,0-11.2A6.5,6.5,0,0,1,8.23,3.25a121.62,121.62,0,0,1,15.51,0A6.51,6.51,0,0,1,29.8,9.19a77.53,77.53,0,0,1,0,11.2,6.61,6.61,0,0,1-6.66,6.07H19.48L12.63,31V26.46" fill="#FFFFFF"></path>
+                      <path d="M19.57,21.68h3.67a2.08,2.08,0,0,0,2.11-1.81,89.86,89.86,0,0,0,0-10.38,1.9,1.9,0,0,0-1.84-1.74,113.15,113.15,0,0,0-15,0A1.9,1.9,0,0,0,6.71,9.49a74.92,74.92,0,0,0-.06,10.38,2,2,0,0,0,2.1,1.81h3.81V26.5Z" fill="#FFFFFF"></path>
+                      <svg class="widget-bubble-dot-icon" viewBox="0 0 32 40" xmlns="http://www.w3.org/2000/svg"><circle r="2.5" cy="20" cx="8" fill="#009CE0"></circle><circle r="2.5" cy="20" cx="16" fill="#009CE0"></circle><circle r="2.5" cy="20" cx="24" fill="#009CE0"></circle></svg>
+                      <svg class='widget-loading' xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid" width="32" height="32" style="shape-rendering: auto;background: rgb(255, 255, 255);visibility: hidden;"><g><circle stroke-dasharray="164.93361431346415 56.97787143782138" r="30" stroke-width="10" stroke="#009CE0" fill="none" cy="50" cx="50"><animateTransform keyTimes="0;1" values="0 50 50;360 50 50" dur="1s" repeatCount="indefinite" type="rotate" attributeName="transform"></animateTransform></circle><g></g></g></svg>
+                    </svg>
+                </button>
+            </div>
+            `;
+            let div = document.createElement("div");
+            div.innerHTML = htmlTemplate;
+            return div.children[0];
+        }
+
+        let button = getButton();
+        button.onclick = function () {
+            if (loaded) return;
+            loaded = true;
+            let dotIcon = button.querySelector(".wx-widget-bubble .widget-bubble-dot-icon");
+            dotIcon.style.display = "none";
+            let loading = button.querySelector(".wx-widget-bubble .widget-loading");
+            loading.style.visibility = "visible";
+            runLiveChat(button);
+        };
+        document.body.appendChild(button);
+    };
+
+    if (d.readyState === "complete") {
+        createLiveChatButton();
+    } else {
+        d.addEventListener("readystatechange", function () {
+            if (d.readyState === "complete") {
+                createLiveChatButton();
+            }
+        });
+    }
+})(document, "script");
+
+window.addEventListener("chatwoot:on-start-conversation", function () {
+    let passport = localStorage.getItem("passport_user_info");
+    if (passport) {
+        passport = JSON.parse(passport);
+        if (!passport || passport.user_id === 0) {
+            return
+        }
+        let domain = window.location.host;
+
+        let identities = [passport.user_id];
+        if (passport.telephone) {
+            identities.push(passport.telephone);
+        }
+        if (passport.email) {
+            identities.push(passport.email);
+        }
+        let identity = identities.join("-");
+
+        window.$chatwoot.setUser(identity, {
+            name: passport.nickname,
+            phone_number: passport.telephone,
+            email: passport.email,
+            identifier: passport.user_id,
+            avatar_url: passport.avatar,
+            custom_attributes: {
+                userId: passport.user_id,
+                licenseType: passport.license_type,
+                source: domain,
+            }
+        });
+    }
+});
